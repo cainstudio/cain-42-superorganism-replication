@@ -1,0 +1,13 @@
+{
+ "schema": "cain42.record_level_evidence.index.v1",
+ "repo": "cain-42-superorganism-replication",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "bundles": [
+  {
+   "bundle": "e356r-superorganism-replication-2026-12-04",
+   "merkle_root": "0ab2d7bde3f99b0ec67c72b699872548e6594ee7a1aaa990bcbe5f245055e6c8",
+   "files": 9,
+   "verifier": "verify_e356r_offline.py"
+  }
+ ]
+}
